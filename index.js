@@ -50,7 +50,6 @@ function funkyMath(a, b, c, d) {
 console.log(funkyMath("5 + 10 / 15 + 20"));
 
 
-
 // TODO: Create an object called ‘me’ with properties of first name, last name, age,
 //favourite colour, dream car
 
